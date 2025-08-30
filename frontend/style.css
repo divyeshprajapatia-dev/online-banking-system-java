@@ -1,0 +1,1 @@
+body{font-family:Arial;background:#0f172a;color:#e2e8f0} .container{max-width:900px;margin:auto;padding:24px} .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px} .card{background:#111827;border:1px solid #1f2937;border-radius:14px;padding:16px}

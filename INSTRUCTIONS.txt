@@ -1,0 +1,12 @@
+
+Quick Start
+1) Run database.sql in MySQL.
+2) Edit backend/src/bank/DBConnection.java with your MySQL password.
+3) Compile & run:
+   cd backend/src
+   javac -cp .:mysql-connector-j.jar bank/**/*.java
+   java  -cp .:mysql-connector-j.jar bank.Main
+(Use ';' on Windows instead of ':')
+
+Demo Admin: admin / admin123
+Demo Users: alice@example.com / alice123, bob@example.com / bob123
